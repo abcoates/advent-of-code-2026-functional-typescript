@@ -1,0 +1,24 @@
+{
+  "name": "advent-of-code-2026-functional-typescript",
+  "version": "1.0.0",
+  "description": "For this year's Advent of Code, for as much of it as I get to do, I thought it would be fun to learn functional Typescript, using the Purify package.  The code is done using Jupyter Notebooks, running the 'tslab' kernel.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abcoates/advent-of-code-2026-functional-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/abcoates/advent-of-code-2026-functional-typescript/issues"
+  },
+  "homepage": "https://github.com/abcoates/advent-of-code-2026-functional-typescript#readme",
+  "dependencies": {
+    "purify-ts": "^2.1.4"
+  }
+}
